@@ -47,7 +47,7 @@ button:focus-visible,a:focus-visible { outline:3px solid var(--pink); outline-of
 .rounds { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:22px; }.round { display:flex; align-items:center; gap:10px; cursor:pointer; border:1px solid var(--line); border-radius:13px; padding:12px; background:transparent; color:#688491; text-align:left; transition:.2s; }.round span { width:26px;height:26px;flex:0 0 26px;border-radius:50%;display:grid;place-items:center;background:#f0e7dc;font-size:13px;font-weight:900; }.round b {font-size:13px}.round.active{background:var(--ink);color:white;border-color:var(--ink)}.round.active span{background:var(--pink);color:white}.round.done{border-color:#b9decf;color:var(--green)}.round.done span{background:#dff0e8}
 .game-card { background:var(--paper); border:1px solid var(--line); border-radius:24px; padding:clamp(25px,5vw,48px); box-shadow:0 16px 40px rgba(22,71,90,.07); min-height:400px; }.game-label{font-size:13px;color:var(--pink);font-weight:900;text-transform:uppercase;letter-spacing:.1em;margin:0 0 10px}.game-title{font-family:"Nunito Sans",sans-serif;font-size:33px;font-weight:900;line-height:1.08;margin:0 0 10px;letter-spacing:-.035em}.game-description{color:#587684;font-weight:700;margin:0 0 30px;line-height:1.55}.scenario{background:#fff4f6;border-left:4px solid var(--pink);padding:17px 20px;border-radius:0 12px 12px 0;margin:0 0 26px;font-weight:800;line-height:1.5}.choice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.choice{cursor:pointer;background:white;border:1.5px solid #dce5e5;border-radius:14px;padding:17px;text-align:left;color:var(--ink-dark);font-family:"Noto Sans Devanagari";font-size:20px;font-weight:600;transition:.18s}.choice small{display:block;font-family:"Nunito Sans";font-size:12px;margin-top:3px;color:#718d98;font-weight:800}.choice:hover:not(:disabled){border-color:var(--pink);transform:translateY(-2px)}.choice.correct{background:#effaf5;border-color:var(--green);color:var(--green)}.choice.wrong{background:#fff0f3;border-color:var(--pink);color:var(--pink)}.choice:disabled{cursor:default}.feedback{margin-top:22px;padding:14px 17px;border-radius:12px;background:#edf7f4;color:#276b55;font-weight:800;line-height:1.45}.next{margin-top:22px;cursor:pointer;border:0;border-radius:12px;padding:14px 20px;background:var(--pink);color:#fff;font-weight:900;box-shadow:0 5px 0 var(--pink-dark);transition:.15s}.next:hover{transform:translateY(-1px)}.next:active{transform:translateY(3px);box-shadow:0 2px 0 var(--pink-dark)}
 .sentence{font-family:"Noto Sans Devanagari";font-size:24px;line-height:1.7;background:#f7f4ee;border-radius:14px;padding:18px;margin-bottom:20px}.word-options{display:flex;gap:10px;flex-wrap:wrap}.word-option{border:1.5px solid var(--ink);border-radius:999px;background:white;padding:10px 16px;color:var(--ink);cursor:pointer;font-family:"Noto Sans Devanagari";font-size:17px;font-weight:700;transition:.18s}.word-option:hover:not(:disabled){background:#e7f0ed}.word-option.correct{background:#effaf5;border-color:var(--green);color:var(--green)}.word-option.wrong{background:#fff0f3;border-color:var(--pink);color:var(--pink)}.opinion{display:grid;gap:12px}.opinion button{border:1.5px solid #dce5e5;background:#fff;border-radius:13px;text-align:left;padding:15px 18px;color:var(--ink-dark);cursor:pointer;font-family:"Noto Sans Devanagari";font-size:17px;font-weight:600}.finish{padding:15px;background:#fff4df;border-radius:13px;font-weight:800;line-height:1.5}.finish-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.finish-actions .next{margin-top:0}.restart{background:var(--ink);box-shadow:0 5px 0 var(--ink-dark)}.catalog{background:#e7f0ed;color:var(--ink);box-shadow:0 5px 0 #bfd4cd}.catalog:active{box-shadow:0 2px 0 #bfd4cd}
-.chat-window{border:1px solid #dce5e5;border-radius:16px;overflow:hidden;background:#f7f6f1;margin-bottom:16px}.chat-bar{display:flex;align-items:center;gap:10px;padding:12px 15px;background:white;border-bottom:1px solid #e5e6e2}.chat-avatar{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:white;font-weight:900}.chat-bar b{display:block;font-size:14px}.chat-bar small{display:block;font-size:11px;color:var(--green);font-weight:800}.chat-progress{margin-left:auto;color:#78919b;font-size:12px;font-weight:900}.chat-messages{height:clamp(230px,31vw,300px);overflow-y:auto;overscroll-behavior:contain;padding:1px 0;scrollbar-width:none}.chat-messages::-webkit-scrollbar{display:none}.message{max-width:79%;padding:12px 14px;margin:16px;font-family:"Noto Sans Devanagari";font-size:17px;line-height:1.5}.incoming{border-radius:4px 14px 14px;background:white;box-shadow:0 2px 8px rgba(22,71,90,.07)}.outgoing{margin-left:auto;border-radius:14px 4px 14px 14px;background:#dff0e8;color:#20674f}.chat-hint{padding:0 16px 14px;color:#6d8891;font-size:12px;font-weight:800}.chat-hint.typing{color:#78919b;font-style:italic}.chat-choices{display:grid;gap:10px}.chat-choices .choice{font-size:17px}.chat-choices .choice.correct{background:#effaf5;border-color:var(--green);color:var(--green)}.chat-choices .choice.wrong{background:#fff0f3;border-color:var(--pink);color:var(--pink)}
+.chat-window{border:1px solid #dce5e5;border-radius:16px;overflow:hidden;background:#f7f6f1;margin-bottom:16px}.chat-bar{display:flex;align-items:center;gap:10px;padding:12px 15px;background:white;border-bottom:1px solid #e5e6e2}.chat-avatar{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:white;font-weight:900}.chat-bar b{display:block;font-size:14px}.chat-bar small{display:block;font-size:11px;color:var(--green);font-weight:800}.chat-progress{margin-left:auto;color:#78919b;font-size:12px;font-weight:900}.chat-messages{height:clamp(230px,31vw,300px);overflow-y:auto;overscroll-behavior:contain;padding:1px 0;scrollbar-width:none}.chat-messages::-webkit-scrollbar{display:none}.message{box-sizing:border-box;width:fit-content;max-width:79%;padding:12px 14px;margin:16px;overflow-wrap:anywhere;font-family:"Noto Sans Devanagari";font-size:17px;line-height:1.5}.incoming{border-radius:4px 14px 14px;background:white;box-shadow:0 2px 8px rgba(22,71,90,.07)}.outgoing{margin-left:auto;border-radius:14px 4px 14px 14px;background:#dff0e8;color:#20674f;text-align:right}.chat-hint{padding:0 16px 14px;color:#6d8891;font-size:12px;font-weight:800}.chat-hint.typing{color:#78919b;font-style:italic}.chat-choices{display:grid;gap:10px}.chat-choices .choice{font-size:17px}.chat-choices .choice.correct{background:#effaf5;border-color:var(--green);color:var(--green)}.chat-choices .choice.wrong{background:#fff0f3;border-color:var(--pink);color:var(--pink)}
 .message.outgoing.is-sent,.message.incoming.is-received{animation:chat-message-in .32s cubic-bezier(.2,.75,.25,1) both}@keyframes chat-message-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 .match-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.match-column{display:grid;gap:9px}.match-column p{margin:0 0 2px;color:#6d8891;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.08em}.match-card{min-height:56px;border:1.5px solid #dce5e5;border-radius:13px;padding:11px 13px;background:#fff;color:var(--ink-dark);text-align:center;cursor:pointer;font-weight:800;font-size:16px;transition:.18s}.match-column:first-child .match-card{font-family:"Noto Sans Devanagari";font-size:18px}.match-card:hover:not(:disabled){border-color:var(--pink);transform:translateY(-1px)}.match-card.selected{border-color:var(--ink);background:#e7f0ed;box-shadow:0 0 0 3px rgba(25,83,107,.1)}.match-card.matched{background:#effaf5;border-color:var(--green);color:var(--green);cursor:default}.match-card.wrong{background:#fff0f3;border-color:var(--pink);color:var(--pink)}
 .mode-options[hidden],.difficulty-picker[hidden]{display:none!important}.difficulty-picker{display:grid;gap:10px;margin-top:24px}.difficulty-intro{margin:0 0 5px;color:#587684;font-size:14px;font-weight:800;line-height:1.5}.difficulty-option{display:flex;align-items:center;gap:14px;width:100%;padding:15px 17px;border:1.5px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink-dark);text-align:left;cursor:pointer;box-shadow:0 8px 20px rgba(22,71,90,.05);transition:.18s}.difficulty-option:hover{transform:translateY(-2px);border-color:var(--pink)}.difficulty-option>span:nth-child(2){display:grid;gap:2px}.difficulty-option b{font-size:17px}.difficulty-option small{color:#6e8993;font-size:12px;font-weight:800}.difficulty-badge{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:50%;background:#e7f0ed;color:var(--ink);font-weight:900}.pahalvaan-option .difficulty-badge{background:#fff0f3;color:var(--pink);font-size:20px}.digits-number{width:54px;flex-basis:54px;font-family:"Noto Sans Devanagari";font-size:16px}.digit-tools{display:flex;justify-content:flex-end;margin:-14px 0 20px}.digit-cheat-button{border:1px solid var(--line);border-radius:999px;padding:8px 13px;background:#fff;color:var(--ink);font-size:13px;font-weight:900;cursor:pointer;transition:.18s}.digit-cheat-button:hover{border-color:var(--pink);color:var(--pink)}.digit-progress{margin:0 0 12px;text-align:center;color:#6d8891;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}.digit-prompt{margin:0 0 14px;text-align:center;color:#547583;font-weight:900;line-height:1.45}.digit-display{display:grid;place-items:center;min-height:142px;margin:0 auto 22px;color:var(--ink);font-family:"Noto Sans Devanagari";font-size:clamp(66px,13vw,100px);font-weight:800;line-height:1.35;text-align:center}.digit-choices .choice{text-align:center;font-size:24px}.digit-context{max-width:640px;margin:0 auto 22px;text-align:center}.digit-compose{max-width:600px;margin:0 auto}.digit-target{margin:0 auto 12px;color:var(--ink);font-size:clamp(34px,8vw,52px);font-weight:900;text-align:center;letter-spacing:.08em}.digit-compose-answer{display:flex;align-items:center;justify-content:center;gap:7px;min-height:70px;margin:0 auto 17px;padding:10px 15px;border:1.5px dashed #c8d8d8;border-radius:15px;background:#f7f4ee;color:var(--ink);font-family:"Noto Sans Devanagari";font-size:32px;font-weight:800;letter-spacing:.1em}.digit-compose-answer.correct{border-style:solid;border-color:var(--green);background:#effaf5;color:var(--green)}.digit-compose-answer.wrong{border-style:solid;border-color:var(--pink);background:#fff0f3;color:var(--pink)}.digit-compose-answer small{display:block;margin-left:8px;font-family:"Nunito Sans",sans-serif;font-size:12px;letter-spacing:0}.digit-compose-placeholder{color:#a9babd}.digit-keypad{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.digit-key{min-height:58px;border:1.5px solid #dce5e5;border-radius:13px;background:#fff;color:var(--ink);font-family:"Noto Sans Devanagari";font-size:25px;font-weight:800;cursor:pointer;transition:.18s}.digit-key:hover{border-color:var(--pink);transform:translateY(-1px)}.digit-compose-actions{display:flex;justify-content:center;gap:9px;margin-top:12px}.digit-edit{border:0;border-radius:999px;padding:8px 13px;background:#e7f0ed;color:var(--ink);font-size:12px;font-weight:900;cursor:pointer}.digit-edit:disabled{opacity:.45;cursor:default}.digit-submit{margin-top:16px}.digit-cheat-overlay{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(11,38,50,.64);backdrop-filter:blur(4px)}.digit-cheat-dialog{position:relative;width:min(100%,430px);max-height:min(90vh,700px);overflow:auto;padding:27px 24px 24px;border:1px solid var(--line);border-radius:22px;background:var(--cream);box-shadow:0 24px 80px rgba(0,0,0,.25)}.digit-cheat-dialog h2{margin:0 40px 19px 0;color:var(--ink);font-family:"Nunito Sans",sans-serif;font-size:26px;font-weight:900;line-height:1.1}.digit-cheat-close{position:absolute;top:17px;right:17px;width:34px;height:34px;border:0;border-radius:50%;background:#e7f0ed;color:var(--ink);font-size:24px;line-height:1;cursor:pointer}.digit-cheat-table{display:grid;gap:6px}.digit-cheat-table>div{display:grid;grid-template-columns:1fr 1fr;align-items:center;text-align:center}.digit-cheat-table>div:first-child{padding:8px;color:#6d8891;font-size:12px}.digit-cheat-table>div:not(:first-child){padding:5px 8px;border-radius:10px;background:#fff}.digit-cheat-table span:first-child{color:var(--ink);font-family:"Noto Sans Devanagari";font-size:24px;font-weight:800}.digit-cheat-table span:last-child{font-size:19px;font-weight:900}.cheat-joke{margin:4px 0 14px;color:#587684;font-size:16px;font-weight:800;line-height:1.5}.cheat-joke-glyph{text-align:center;font-size:74px}.blitz-reaction{margin-top:17px;padding:11px 15px;border-radius:12px;text-align:center;font-size:18px;font-weight:900;animation:blitz-pop .16s ease-out both}.blitz-reaction.correct{background:#effaf5;color:var(--green)}.blitz-reaction.wrong{background:#fff0f3;color:var(--pink)}.blitz-digit{min-height:100px;margin-bottom:12px}@keyframes blitz-pop{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
@@ -58,6 +58,7 @@ body[data-digits-only="true"] .lesson-picker,body[data-digits-only="true"] #back
 .semantic-board{position:relative;padding:2px 0 0}.semantic-hint{margin:0 0 14px;color:#6d8891;text-align:center;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}.semantic-center{position:relative;z-index:1;width:min(184px,56vw);aspect-ratio:1;display:grid;place-items:center;margin:0 auto 19px;border:2px solid var(--ink);border-radius:50%;background:#e7f0ed;color:var(--ink);box-shadow:0 10px 0 rgba(25,83,107,.08)}.semantic-center::before,.semantic-center::after{content:"";position:absolute;border:1px solid var(--peach);border-radius:50%;pointer-events:none;z-index:0}.semantic-center::before{inset:-9px}.semantic-center::after{inset:-17px;opacity:.58}.semantic-center span{position:relative;z-index:1;display:block;max-width:78%;font-family:"Noto Sans Devanagari";font-size:28px;font-weight:800;line-height:1.25;text-align:center}.semantic-cloud{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 9px;max-width:650px;margin:0 auto}.semantic-chip{border:1.5px solid #dce5e5;border-radius:999px;padding:10px 14px;background:#fff;color:var(--ink-dark);cursor:pointer;font-family:"Noto Sans Devanagari";font-size:17px;font-weight:700;line-height:1.15;transition:.18s}.semantic-chip:nth-child(3n+2){transform:translateY(4px)}.semantic-chip:hover:not(:disabled){border-color:var(--pink);transform:translateY(-2px)}.semantic-chip:nth-child(3n+2):hover:not(:disabled){transform:translateY(2px)}.semantic-chip.selected{border-color:var(--ink);background:#e7f0ed;box-shadow:0 0 0 3px rgba(25,83,107,.1)}.semantic-chip.correct{background:#effaf5;border-color:var(--green);color:var(--green)}.semantic-chip.wrong{background:#fff0f3;border-color:var(--pink);color:var(--pink)}.semantic-chip.missed{box-shadow:0 0 0 3px rgba(40,132,101,.13)}.semantic-chip:disabled{cursor:default}.semantic-check{display:block;margin:25px auto 0;cursor:pointer;border:0;border-radius:12px;padding:14px 20px;background:var(--pink);color:#fff;font-weight:900;box-shadow:0 5px 0 var(--pink-dark);transition:.15s}.semantic-check:hover:not(:disabled){transform:translateY(-1px)}.semantic-check:active:not(:disabled){transform:translateY(3px);box-shadow:0 2px 0 var(--pink-dark)}.semantic-check:disabled{cursor:default;opacity:.46;box-shadow:none}
 .order-board{max-width:690px;margin:0 auto}.order-slots{display:grid;gap:8px;min-height:74px;padding:13px;background:#f7f4ee;border:1px dashed #d9d0c5;border-radius:16px}.order-empty{margin:auto;color:#758d96;font-size:14px;font-weight:800}.order-slot,.order-card{border:1.5px solid #dce5e5;border-radius:13px;background:#fff;color:var(--ink-dark);font-family:"Noto Sans Devanagari";font-size:17px;font-weight:700;line-height:1.4;text-align:left}.order-slot{display:flex;align-items:center;gap:10px;padding:10px 13px;cursor:pointer}.order-slot span{width:24px;height:24px;flex:0 0 24px;display:grid;place-items:center;border-radius:50%;background:var(--ink);color:#fff;font-family:"Nunito Sans",sans-serif;font-size:12px;font-weight:900}.order-slot:hover:not(:disabled){border-color:var(--pink)}.order-slot.correct{background:#effaf5;border-color:var(--green);color:var(--green)}.order-slot.wrong{background:#fff0f3;border-color:var(--pink);color:var(--pink)}.order-bank{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}.order-card{min-height:64px;padding:12px 14px;cursor:pointer;transition:.18s}.order-card:hover:not(:disabled){border-color:var(--pink);transform:translateY(-1px)}.order-card.chosen{opacity:.38;cursor:default}.order-solution{display:grid;gap:6px;margin-top:18px;padding:14px 17px;border-radius:12px;background:#edf7f4;color:#276b55;font-weight:800;line-height:1.45}.order-solution span{font-family:"Noto Sans Devanagari";font-size:16px}
 .number-order-board{margin-top:22px}.number-order-board .order-slots{min-height:94px}.number-order-board .order-slot,.number-order-board .order-card{font-size:clamp(19px,3vw,24px);font-weight:800}.number-order-board .order-card{text-align:center}.number-order-board .semantic-check{display:block;margin:20px auto 0}
+.number-order-board .order-slot{touch-action:none;user-select:none;cursor:grab}.number-order-board .order-slot.is-dragging{position:relative;z-index:2;pointer-events:none;cursor:grabbing;opacity:.86;box-shadow:0 12px 25px rgba(22,71,90,.18)}.number-order-board .order-slot.is-drop-target{border-color:var(--pink);background:#fff0f3}.order-drag-hint{margin:8px 4px 0;color:#6d8891;font-size:12px;font-weight:800}
 .semantic-chip small{display:block;margin-top:4px;font-family:"Nunito Sans",sans-serif;font-size:11px;font-weight:900;line-height:1.25;opacity:.78}
 @media(max-width:600px){.semantic-center{width:138px;margin-bottom:18px}.semantic-center span{font-size:24px}.semantic-cloud{gap:8px}.semantic-chip{padding:9px 12px;font-size:15px}.semantic-chip:nth-child(3n+2){transform:none}.semantic-chip:nth-child(3n+2):hover:not(:disabled){transform:translateY(-2px)}}
 @media(max-width:600px){.order-bank{grid-template-columns:1fr}.order-card{min-height:54px;font-size:16px}.order-slot{font-size:16px}}
@@ -89,6 +90,9 @@ body[data-digits-only="true"] .lesson-picker,body[data-digits-only="true"] #back
 .number-compare>span:not(.compare-separator){min-width:0;overflow-wrap:anywhere}
 .number-compare .compare-separator{color:#7b929a;font-family:"Nunito Sans",sans-serif;font-size:14px;font-weight:900}
 .number-compare.digit-comparison{font-size:clamp(46px,9vw,84px)}
+.comparison-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+.comparison-choices .choice{display:grid;place-items:center;min-height:112px;text-align:center;font-family:"Noto Sans Devanagari",sans-serif;font-size:clamp(30px,5vw,48px);font-weight:800;line-height:1.3;overflow-wrap:anywhere}
+.comparison-choices.digit-comparison-choices .choice{font-size:clamp(48px,8vw,72px)}
 .digit-count-scene{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(2px,.8vw,9px);width:min(100%,560px);min-height:170px;margin:16px auto 24px;padding:16px;border:1.5px solid #d9e9e9;border-radius:20px;background:#f1f8f8}
 .digit-count-scene img{display:block;width:clamp(58px,10vw,94px);height:clamp(58px,10vw,94px);object-fit:contain}
 @media(max-width:480px){.digit-count-scene{gap:3px;padding:9px;min-height:125px;border-radius:15px}.digit-count-scene img{width:clamp(48px,16vw,74px);height:clamp(48px,16vw,74px)}}
@@ -509,18 +513,21 @@ function sameLengthNumberChoices(correct, count) {
 
 function makeDigitChatRound(level, config) {
   const scenes = [
-    { message: glyph => `Я на вокзале. На табло платформа ${glyph}. К какой идти?`, reply: value => `К платформе ${value}.` },
-    { message: glyph => `Нашла платформу! На билете вагон ${glyph}. Какой искать?`, reply: value => `Вагон ${value}.` },
-    { message: glyph => `Я в вагоне. Моё место ${glyph}. Куда садиться?`, reply: value => `На место ${value}.` },
-    { message: glyph => `На двери секции написано ${glyph}. Это какой номер?`, reply: value => `Секция ${value}.` },
-    { message: glyph => `Остался выход ${glyph}. К какому идти?`, reply: value => `К выходу ${value}.` }
+    { message: glyph => `Я на вокзале. На табло платформа ${glyph}. К какой идти?`, retry: glyph => `На табло платформа ${glyph}. К какой идти?`, reply: value => `К платформе ${value}.`, wrong: 'Тут поезд вообще не туда 😅' },
+    { message: glyph => `Нашла платформу! На билете вагон ${glyph}. Какой искать?`, retry: glyph => `На билете вагон ${glyph}. Какой искать?`, reply: value => `Вагон ${value}.`, wrong: 'Тут спит какой-то мужик. Кажется, вагон не мой.' },
+    { message: glyph => `Я в вагоне. Моё место ${glyph}. Куда садиться?`, retry: glyph => `Моё место ${glyph}. Куда садиться?`, reply: value => `На место ${value}.`, wrong: 'Тут спит какой-то мужик. Похоже, место занято.' },
+    { message: glyph => `На двери секции написано ${glyph}. Это какой номер?`, retry: glyph => `На двери секции написано ${glyph}. Это какой номер?`, reply: value => `Секция ${value}.`, wrong: 'За этой дверью проводники пьют чай. Секция, похоже, не та.' },
+    { message: glyph => `Остался выход ${glyph}. К какому идти?`, retry: glyph => `На указателе выход ${glyph}. К какому идти?`, reply: value => `К выходу ${value}.`, wrong: 'Я вышла не там и снова вижу тот же киоск 😅' },
+    { message: glyph => `На станции я нашла камеру хранения. Мой шкафчик ${glyph}. Какой открыть?`, retry: glyph => `Мой шкафчик ${glyph}. Какой открыть?`, reply: value => `Шкафчик ${value}.`, wrong: 'Здесь чужой чемодан. Мой явно в другом шкафчике.' },
+    { message: glyph => `Такси ждёт на стоянке ${glyph}. К какой идти?`, retry: glyph => `Такси ждёт на стоянке ${glyph}. К какой идти?`, reply: value => `К стоянке ${value}.`, wrong: 'Здесь ни одного такси. Похоже, не та стоянка.' }
   ];
-  const count = level === 'warmup' ? 3 : level === 'drive' ? 4 : 5;
+  const count = level === 'warmup' ? 3 : level === 'drive' ? 4 : 7;
   const choiceCount = Math.min(config.choices, 6);
   const dialogue = pickSome(digits, count).map((digit, index) => {
     const scene = scenes[index];
     const choices = makeChoices(String(digit.value), digits.map(item => String(item.value)), choiceCount).map(scene.reply);
-    return { message: scene.message(digit.glyph), choices, answer: choices.indexOf(scene.reply(digit.value)), explanation: `${digit.glyph} — это ${digit.value}.` };
+    return { message: scene.message(digit.glyph), retryQuestion: scene.retry(digit.glyph), wrongReply: scene.wrong,
+      choices, answer: choices.indexOf(scene.reply(digit.value)), explanation: `${digit.glyph} — это ${digit.value}.` };
   });
   return { type: 'chat', trainingTag: 'узнай цифру', label: 'Задание 2 · чат с Наташей', title: 'Чат с Наташей',
     description: 'Помоги Наташе найти платформу, вагон и место.', chatName: 'Наташа', chatAvatar: 'Н', chatTwoColumns: true, dialogue };
@@ -706,7 +713,7 @@ function makeComparisonQuestions(config, kind) {
     const choices = shuffle([notation(first, kind), notation(second, kind)]);
     const bigger = Math.max(first, second);
     return {
-      prompt: 'Какое число больше?', compare: [notation(first, kind), notation(second, kind)],
+      prompt: kind === 'digit' ? 'Какая цифра больше?' : 'Какое число больше?', compare: [notation(first, kind), notation(second, kind)],
       choices, answer: choices.indexOf(notation(bigger, kind)),
       explanation: `${notation(bigger, kind)} — это ${bigger}; больше, чем ${Math.min(first, second)}.`
     };
@@ -832,17 +839,22 @@ function createDevanagariNumberRounds(level = 'warmup', { includeEndings = false
   const values = range(config.max);
   const pairs = pickSome(values, config.pairs).map(value => ({ key: `number-${value}`, hi: word(value), ru: String(value) }));
   const chatScenes = [
-    { message: name => `Кондуктор назвал маршрут «${name}». Какой автобус мне нужен?`, reply: value => `Автобус № ${value}.` },
-    { message: name => `Нашла автобус! Водитель сказал, что билет стоит «${name}». Сколько рупий приготовить?`, reply: value => `${value} рупий.` },
-    { message: name => `В билете место «${name}». Какое кресло искать?`, reply: value => `Место ${value}.` },
-    { message: name => `Приехала. Администратор назвал комнату «${name}». Какой это номер?`, reply: value => `Комната ${value}.` },
-    { message: name => `На стойке мне назвали талон «${name}». Какой номер на экране?`, reply: value => `Талон № ${value}.` }
+    { message: name => `Кондуктор назвал маршрут «${name}». Какой автобус мне нужен?`, retry: name => `Кондуктор назвал маршрут «${name}». Какой автобус мне нужен?`, reply: value => `Автобус № ${value}.`, wrong: 'Я уехала не в ту сторону 😅' },
+    { message: name => `Нашла автобус! Водитель сказал, что билет стоит «${name}». Сколько рупий приготовить?`, retry: name => `Билет стоит «${name}». Сколько рупий приготовить?`, reply: value => `${value} рупий.`, wrong: (chosen, correct) => chosen < correct ? 'Кажется, этого маловато — водитель попросил доплатить.' : 'Говорит, что нечем разменять. Похоже, с суммой мы напутали.' },
+    { message: name => `В билете место «${name}». Какое кресло искать?`, retry: name => `В билете место «${name}». Какое кресло искать?`, reply: value => `Место ${value}.`, wrong: 'Тут спит какой-то мужик.' },
+    { message: name => `Приехала. Администратор назвал комнату «${name}». Какой это номер?`, retry: name => `Администратор назвал комнату «${name}». Какой это номер?`, reply: value => `Комната ${value}.`, wrong: 'Дверь не открывается. Номер, кажется, не тот.' },
+    { message: name => `На стойке мне назвали талон «${name}». Какой номер на экране?`, retry: name => `На стойке мне назвали талон «${name}». Какой номер на экране?`, reply: value => `Талон № ${value}.`, wrong: 'На табло зовут кого-то другого.' },
+    { message: name => `На бирке от камеры хранения шкафчик «${name}». Какой открыть?`, retry: name => `На бирке шкафчик «${name}». Какой открыть?`, reply: value => `Шкафчик ${value}.`, wrong: 'В этом шкафчике чужой чемодан!' },
+    { message: name => `В кафе мой заказ «${name}». Какой номер ждать?`, retry: name => `Мой заказ «${name}». Какой номер ждать?`, reply: value => `Заказ № ${value}.`, wrong: 'Бариста протянул чужой чай.' }
   ];
-  const chatCount = level === 'warmup' ? 3 : level === 'drive' ? 4 : 5;
+  const chatCount = level === 'warmup' ? 3 : level === 'drive' ? 4 : 7;
   const dialogue = pickSome(values.slice(1), chatCount).map((value, index) => {
     const scene = chatScenes[index];
-    const choices = makeChoices(String(value), values.map(String), config.choices).map(scene.reply);
-    return { message: scene.message(word(value)), choices, answer: choices.indexOf(scene.reply(value)), explanation: `${word(value)} — это ${value}.` };
+    const choiceValues = makeChoices(String(value), values.map(String), config.choices).map(Number);
+    const choices = choiceValues.map(scene.reply);
+    return { message: scene.message(word(value)), retryQuestion: scene.retry(word(value)),
+      wrongReply: selected => typeof scene.wrong === 'function' ? scene.wrong(choiceValues[selected], value) : scene.wrong,
+      choices, answer: choices.indexOf(scene.reply(value)), explanation: `${word(value)} — это ${value}.` };
   });
   const confusing = pickTargets(config.max, config.questions).map(value => {
     const choices = nearbyChoices(value, config.max, config.choices, 'word');
@@ -1104,9 +1116,9 @@ const westernNumber = value => new Intl.NumberFormat('en-US').format(value);
 const indianNumber = value => new Intl.NumberFormat('en-IN').format(value);
 
 function makeLargeNumberChatRound() {
-  const stage = (message, correct, distractors, explanation) => {
+  const stage = (message, correct, distractors, explanation, wrongReply) => {
     const choices = shuffle([correct, ...distractors]);
-    return { message, choices, answer: choices.indexOf(correct), explanation };
+    return { message, retryQuestion: message, wrongReply, choices, answer: choices.indexOf(correct), explanation };
   };
   const rupees = value => `${indianNumber(value)} ₹`;
   const lakhCount = pick([10, 20, 30, 50]);
@@ -1129,11 +1141,11 @@ function makeLargeNumberChatRound() {
   ];
   const grantChoices = [grantBase, grantLakhs].flatMap(count => [`${numberWords[count]} लाख।`, `${numberWords[count]} करोड़।`]);
   const dialogue = [
-    stage(`Смотрю квартиру за ${rupees(lakhCount * 100000)}. Сколько это лакхов или кроров?`, `${counted(lakhCount, 'лакх', 'лакха', 'лакхов')}.`, pairedAmounts(lakhBase, lakhCount).filter(choice => choice !== `${lakhCount} лакхов.`), `${rupees(lakhCount * 100000)} = ${lakhCount} лакхов.`),
-    stage(`Теперь машина за ${westernNumber(carValue)} ₹. Как записать цену с индийскими запятыми?`, `${rupees(carValue)}.`, [carValue / 10, carValue * 10, carValue * 100].map(value => `${rupees(value)}.`), `${westernNumber(carValue)} ₹ = ${rupees(carValue)} = ${carValue / 100000} лакхов.`),
-    stage(`В объявлении о гранте указано ${rupees(grantLakhs * 100000)}. Как назвать эту сумму на хинди?`, `${grantWord}।`, grantChoices.filter(choice => choice !== `${grantWord}।`), `${rupees(grantLakhs * 100000)} = ${grantLakhs} лакхов = ${grantWord}।`),
-    stage(`В статье пишут, что домик для кота болливудской звезды стоит ${rupees(catValue)}. Это сколько кроров или лакхов?`, catAnswer, pairedAmounts(catBase, catBase * 10).filter(choice => choice !== catAnswer), `${rupees(catValue)} = ${catAnswer}`),
-    stage(`В другой статье пишут, что политика подозревают в получении взятки в размере ${westernNumber(croreCount * 10000000)} ₹. Это сколько кроров или лакхов?`, `${counted(croreCount, 'крор', 'крора', 'кроров')}.`, [`${counted(croreCount, 'лакх', 'лакха', 'лакхов')}.`, `${croreCount * 10} лакхов.`, `${croreCount * 10} кроров.`], `${westernNumber(croreCount * 10000000)} ₹ = ${rupees(croreCount * 10000000)} = ${counted(croreCount, 'крор', 'крора', 'кроров')}.`)
+    stage(`Смотрю квартиру за ${rupees(lakhCount * 100000)}. Сколько это лакхов или кроров?`, `${counted(lakhCount, 'лакх', 'лакха', 'лакхов')}.`, pairedAmounts(lakhBase, lakhCount).filter(choice => choice !== `${lakhCount} лакхов.`), `${rupees(lakhCount * 100000)} = ${lakhCount} лакхов.`, 'Риелтор посмотрел на меня как-то странно. Давай пересчитаем.'),
+    stage(`Теперь машина за ${westernNumber(carValue)} ₹. Как записать цену с индийскими запятыми?`, `${rupees(carValue)}.`, [carValue / 10, carValue * 10, carValue * 100].map(value => `${rupees(value)}.`), `${westernNumber(carValue)} ₹ = ${rupees(carValue)} = ${carValue / 100000} лакхов.`, 'Продавец говорит, что запятые куда-то уехали.'),
+    stage(`В объявлении о гранте указано ${rupees(grantLakhs * 100000)}. Как назвать эту сумму на хинди?`, `${grantWord}।`, grantChoices.filter(choice => choice !== `${grantWord}।`), `${rupees(grantLakhs * 100000)} = ${grantLakhs} лакхов = ${grantWord}।`, 'В заявке теперь совсем другая сумма.'),
+    stage(`В статье пишут, что домик для кота болливудской звезды стоит ${rupees(catValue)}. Это сколько кроров или лакхов?`, catAnswer, pairedAmounts(catBase, catBase * 10).filter(choice => choice !== catAnswer), `${rupees(catValue)} = ${catAnswer}`, 'Кот явно рассчитывал на другой бюджет.'),
+    stage(`В другой статье пишут, что политика подозревают в получении взятки в размере ${westernNumber(croreCount * 10000000)} ₹. Это сколько кроров или лакхов?`, `${counted(croreCount, 'крор', 'крора', 'кроров')}.`, [`${counted(croreCount, 'лакх', 'лакха', 'лакхов')}.`, `${croreCount * 10} лакхов.`, `${croreCount * 10} кроров.`], `${westernNumber(croreCount * 10000000)} ₹ = ${rupees(croreCount * 10000000)} = ${counted(croreCount, 'крор', 'крора', 'кроров')}.`, 'Газета пишет другое число. Кажется, мы промахнулись.')
   ];
   return { type: 'chat', trainingTag: 'большие числа в объявлениях', label: 'Задание 5 · чат с Наташей', title: 'Чат с Наташей',
     description: 'Помоги Наташе разобраться с ценами и суммами в объявлениях.', chatName: 'Наташа', chatAvatar: 'Н', chatTwoColumns: true, dialogue };
@@ -1215,7 +1227,7 @@ let current = 0;
 let score = 0;
 let completed = new Set();
 let chatStep = 0;
-let chatAnswers = [];
+let chatMessages = [];
 let emojiStep = 0;
 let emojiHadError = false;
 let mistakes = [];
@@ -1337,6 +1349,24 @@ function pickDigitFeedback(correct) {
   const choices = digitFeedbackLines[correct ? 'correct' : 'wrong'].filter(line => line !== lastDigitFeedback);
   lastDigitFeedback = choices[Math.floor(Math.random() * choices.length)];
   return lastDigitFeedback;
+}
+const chatFeedbackLines = {
+  correct: ['Верно!', 'Точно:', 'Всё сошлось:', 'Попали в точку!', 'Наташа одобряет:'],
+  wrong: ['Не совсем.', 'В этот раз мимо:', 'Давай сверимся:', 'Если что, шпаргалка — в верхнем углу задания.']
+};
+const chatFeedbackBags = { correct: [], wrong: [] };
+const lastChatFeedback = { correct: '', wrong: '' };
+function pickChatFeedback(correct) {
+  const kind = correct ? 'correct' : 'wrong';
+  if (!chatFeedbackBags[kind].length) {
+    chatFeedbackBags[kind] = shuffle(chatFeedbackLines[kind]);
+    if (chatFeedbackBags[kind][0] === lastChatFeedback[kind]) {
+      [chatFeedbackBags[kind][0], chatFeedbackBags[kind][1]] = [chatFeedbackBags[kind][1], chatFeedbackBags[kind][0]];
+    }
+  }
+  const line = chatFeedbackBags[kind].shift();
+  lastChatFeedback[kind] = line;
+  return line;
 }
 const card = document.querySelector('#game-card');
 const progress = document.querySelector('#progress-fill');
@@ -1485,7 +1515,7 @@ function saveCompletedLesson() {
   updateCatalogProgress();
 }
 function resetProgress() {
-  current = 0; score = 0; completed = new Set(); chatStep = 0; chatAnswers = []; emojiStep = 0; emojiHadError = false; mistakes = []; mistakeKeys = new Set(); reviewIndex = 0; matchSelection = null; matchedPairsByRound = new Map(); matchLocked = false; semanticSelection = new Set(); orderSelection = []; completingPending = false; trackedResults = new Set(); digitSeriesIndex = 0; digitSeriesHadError = false; digitComposeSelection = [];
+  current = 0; score = 0; completed = new Set(); chatStep = 0; chatMessages = []; emojiStep = 0; emojiHadError = false; mistakes = []; mistakeKeys = new Set(); reviewIndex = 0; matchSelection = null; matchedPairsByRound = new Map(); matchLocked = false; semanticSelection = new Set(); orderSelection = []; completingPending = false; trackedResults = new Set(); digitSeriesIndex = 0; digitSeriesHadError = false; digitComposeSelection = [];
 }
 function updateLessonChrome() {
   const { id, title, subtitle, taskCount } = activeLesson.data;
@@ -1503,7 +1533,7 @@ function renderNavigation() {
     const label = round.finalChallenge ? round.title : round.label.split('·')[1].trim();
     return `<button class="round${index === current ? ' active' : ''}" data-round="${index}" aria-current="${index === current ? 'step' : 'false'}"><span>${index + 1}</span><b>${label.charAt(0).toUpperCase() + label.slice(1)}</b></button>`;
   }).join('');
-  roundsNav.querySelectorAll('.round').forEach(button => button.addEventListener('click', () => { current = Number(button.dataset.round); matchSelection = null; matchLocked = false; if (rounds[current].type === 'chat') { chatStep = 0; chatAnswers = []; } if (rounds[current].type === 'emoji') { emojiStep = 0; emojiHadError = false; } if (['digit-series', 'digit-compose', 'large-input'].includes(rounds[current].type)) { digitSeriesIndex = 0; digitSeriesHadError = false; digitComposeSelection = []; orderSelection = []; } render(); }));
+  roundsNav.querySelectorAll('.round').forEach(button => button.addEventListener('click', () => { current = Number(button.dataset.round); matchSelection = null; matchLocked = false; if (rounds[current].type === 'chat') { chatStep = 0; chatMessages = []; } if (rounds[current].type === 'emoji') { emojiStep = 0; emojiHadError = false; } if (['digit-series', 'digit-compose', 'large-input'].includes(rounds[current].type)) { digitSeriesIndex = 0; digitSeriesHadError = false; digitComposeSelection = []; orderSelection = []; } render(); }));
 }
 
 function scoreWord(value) { return value === 1 ? 'балл' : value > 1 && value < 5 ? 'балла' : 'баллов'; }
@@ -1526,12 +1556,14 @@ function answersMarkup(answers, className = 'choice-grid') {
 }
 function chatMarkup(item) {
   const stage = item.dialogue[chatStep];
-  const history = item.dialogue.slice(0, chatStep).map((line, index) => `<div class="message incoming">${line.message}</div><div class="message outgoing">${line.choices[chatAnswers[index]]}</div>`).join('');
-  return `<div class="chat-window"><div class="chat-bar"><span class="chat-avatar">${item.chatAvatar || 'A'}</span><div><b>${item.chatName || 'Аджай'}</b><small>в сети</small></div><span class="chat-progress">${chatStep + 1}/${item.dialogue.length}</span></div><div class="chat-messages">${history}<div class="message incoming">${stage.message}</div></div><div class="chat-hint">Выбери ответ:</div></div>${answersMarkup(stage.choices, `chat-choices${item.chatTwoColumns ? ' chat-choices--two-column' : ''}`)}`;
+  if (!chatMessages.length) chatMessages.push({ side: 'incoming', text: stage.message });
+  const history = chatMessages.map(({ side, text, question }) => `<div class="message ${side}">${question ? `<span>${text}</span> <span>${question}</span>` : text}</div>`).join('');
+  return `<div class="chat-window"><div class="chat-bar"><span class="chat-avatar">${item.chatAvatar || 'A'}</span><div><b>${item.chatName || 'Аджай'}</b><small>в сети</small></div><span class="chat-progress">${chatStep + 1}/${item.dialogue.length}</span></div><div class="chat-messages">${history}</div><div class="chat-hint">Выбери ответ:</div></div>${answersMarkup(stage.choices, `chat-choices${item.chatTwoColumns ? ' chat-choices--two-column' : ''}`)}`;
 }
 function matchMarkup(item) {
   const cards = (items, side) => items.map(pair => `<button class="match-card" data-match data-side="${side}" data-key="${pair.key}">${side === 'hi' ? pair.hi : pair.ru}</button>`).join('');
-  return `<div class="match-grid${activeLesson.data.id === 'large-numbers' ? ` large-number-match${item.trainingTag === 'названия больших чисел' ? ' large-number-word-match' : ''}` : ''}"><div class="match-column"><p>${item.leftLabel || 'Хинди'}</p>${cards(item.hindi, 'hi')}</div><div class="match-column"><p>${item.rightLabel || 'Русский'}</p>${cards(item.russian, 'ru')}</div></div>`;
+  const showLabels = !['digits', 'numbers'].includes(activeLesson.data.id);
+  return `<div class="match-grid${activeLesson.data.id === 'large-numbers' ? ` large-number-match${item.trainingTag === 'названия больших чисел' ? ' large-number-word-match' : ''}` : ''}"><div class="match-column">${showLabels ? `<p>${item.leftLabel || 'Хинди'}</p>` : ''}${cards(item.hindi, 'hi')}</div><div class="match-column">${showLabels ? `<p>${item.rightLabel || 'Русский'}</p>` : ''}${cards(item.russian, 'ru')}</div></div>`;
 }
 function semanticMarkup(item) {
   return `<div class="semantic-board"><div class="semantic-center"><span>${item.center}</span></div><div class="semantic-cloud">${item.options.map((option, index) => `<button class="semantic-chip" type="button" data-semantic="${index}" aria-pressed="false">${option.text}</button>`).join('')}</div><button class="semantic-check" type="button" data-semantic-check disabled>Проверить</button></div>`;
@@ -1549,7 +1581,7 @@ function numberOrderMarkup(stage) {
     ? chosen.map((entry, index) => `<button class="order-slot" type="button" data-number-order-remove="${orderSelection[index]}" lang="hi"><span>${index + 1}</span>${entry.word}</button>`).join('')
     : '<p class="order-empty">Нажимай на числа от меньшего к большему.</p>';
   const bank = stage.orderChoices.map((entry, index) => `<button class="order-card${orderSelection.includes(index) ? ' chosen' : ''}" type="button" data-number-order="${index}" lang="hi" ${orderSelection.includes(index) ? 'disabled' : ''}>${entry.word}</button>`).join('');
-  return `<div class="order-board number-order-board"><div class="order-slots">${slots}</div><div class="order-bank">${bank}</div><button class="semantic-check" type="button" data-number-order-check ${orderSelection.length === stage.orderChoices.length ? '' : 'disabled'}>Проверить</button></div>`;
+  return `<div class="order-board number-order-board"><div class="order-slots">${slots}</div>${chosen.length > 1 ? '<p class="order-drag-hint">Перетащи выбранные слова, чтобы поменять их местами.</p>' : ''}<div class="order-bank">${bank}</div><button class="semantic-check" type="button" data-number-order-check ${orderSelection.length === stage.orderChoices.length ? '' : 'disabled'}>Проверить</button></div>`;
 }
 function bindNumberOrder(item, isReview = false) {
   const stage = item.questions[digitSeriesIndex];
@@ -1558,10 +1590,52 @@ function bindNumberOrder(item, isReview = false) {
     orderSelection.push(Number(button.dataset.numberOrder));
     refresh();
   }));
-  card.querySelectorAll('[data-number-order-remove]').forEach(button => button.addEventListener('click', () => {
-    orderSelection = orderSelection.filter(index => index !== Number(button.dataset.numberOrderRemove));
-    refresh();
-  }));
+  card.querySelectorAll('[data-number-order-remove]').forEach(button => {
+    let drag = null;
+    let didDrag = false;
+    button.addEventListener('pointerdown', event => {
+      if (event.pointerType === 'mouse' && event.button !== 0) return;
+      didDrag = false;
+      drag = { id: event.pointerId, x: event.clientX, y: event.clientY, target: null };
+      button.setPointerCapture(event.pointerId);
+    });
+    button.addEventListener('pointermove', event => {
+      if (!drag || event.pointerId !== drag.id) return;
+      const dx = event.clientX - drag.x;
+      const dy = event.clientY - drag.y;
+      if (!didDrag && Math.hypot(dx, dy) < 8) return;
+      didDrag = true;
+      button.classList.add('is-dragging');
+      button.style.transform = `translate(${dx}px, ${dy}px)`;
+      const target = document.elementFromPoint(event.clientX, event.clientY)?.closest('[data-number-order-remove]');
+      if (drag.target !== target) {
+        drag.target?.classList.remove('is-drop-target');
+        drag.target = target && target !== button ? target : null;
+        drag.target?.classList.add('is-drop-target');
+      }
+    });
+    const finishDrag = event => {
+      if (!drag || event.pointerId !== drag.id) return;
+      const target = drag.target;
+      target?.classList.remove('is-drop-target');
+      button.classList.remove('is-dragging');
+      button.style.transform = '';
+      drag = null;
+      if (event.type !== 'pointerup' || !didDrag || !target) return;
+      const from = orderSelection.indexOf(Number(button.dataset.numberOrderRemove));
+      const to = orderSelection.indexOf(Number(target.dataset.numberOrderRemove));
+      if (from < 0 || to < 0 || from === to) return;
+      orderSelection.splice(to, 0, orderSelection.splice(from, 1)[0]);
+      refresh();
+    };
+    button.addEventListener('pointerup', finishDrag);
+    button.addEventListener('pointercancel', finishDrag);
+    button.addEventListener('click', () => {
+      if (didDrag) { didDrag = false; return; }
+      orderSelection = orderSelection.filter(index => index !== Number(button.dataset.numberOrderRemove));
+      refresh();
+    });
+  });
   card.querySelector('[data-number-order-check]').addEventListener('click', () => {
     const chosenValues = orderSelection.map(index => stage.orderChoices[index].value);
     const correct = stage.orderedValues.every((value, index) => chosenValues[index] === value);
@@ -1637,7 +1711,7 @@ function openDigitCheat(trigger = card.querySelector('[data-digit-cheat]'), chea
       search.placeholder = ordinalGender === 'masculine' ? 'Например, 54 или पहला' : 'Например, 54 или पहली';
       searchOrdinals();
     }));
-    (search || overlay.querySelector('.digit-cheat-close')).focus();
+    overlay.querySelector('.digit-cheat-close').focus();
 }
 function bindDigitCheat() {
   card.querySelector('[data-digit-cheat]')?.addEventListener('click', event => openDigitCheat(event.currentTarget));
@@ -1729,11 +1803,11 @@ function digitSeriesMarkup(item) {
     : wordSequence
     ? `<div class="number-sequence" aria-label="Числовой ряд">${wordSequence}</div>`
     : stage.compare
-      ? `<div class="number-compare${activeLesson.data.id === 'digits' ? ' digit-comparison' : ''}" lang="hi">${stage.compare.map(value => `<span>${value}</span>`).join('<span class="compare-separator">или</span>')}</div>`
+      ? ''
       : stage.display
         ? `<div class="digit-display${sequence ? ' digit-sequence-display' : ''}${stage.wordDisplay ? ' number-word-display' : ''}${stage.ordinalSentence ? ' ordinal-sentence-display' : ''}${stage.largeDisplay ? ' large-number-display' : ''}" ${stage.wordDisplay || sequence ? 'lang="hi"' : ''}>${sequence || stage.display}</div>`
         : '';
-  const answers = stage.orderChoices ? numberOrderMarkup(stage) : answersMarkup(stage.choices, `choice-grid digit-choices${stage.endingRange || stage.wordChoices || stage.sequenceWords || (stage.compare && activeLesson.data.id === 'numbers') ? ' number-word-choices' : ''}`);
+  const answers = stage.orderChoices ? numberOrderMarkup(stage) : answersMarkup(stage.choices, `choice-grid digit-choices${stage.endingRange || stage.wordChoices || stage.sequenceWords ? ' number-word-choices' : ''}${stage.compare ? ` comparison-choices${activeLesson.data.id === 'digits' ? ' digit-comparison-choices' : ''}` : ''}`);
   return `<div class="digit-series"><p class="digit-progress">Вопрос ${digitSeriesIndex + 1} из ${item.questions.length}</p><p class="digit-prompt">${prompt}</p>${detail}${answers}</div>`;
 }
 function largeInputMarkup(item) {
@@ -1877,7 +1951,7 @@ function render() {
   updateHeader();
   const item = rounds[current];
   const description = item.type === 'digit-series' ? item.questions[digitSeriesIndex].description || item.description : item.description;
-  let inner = `${hasNumberCheat(activeLesson.data.id) ? digitCheatMarkup() : ''}<p class="game-label">${item.label}</p><h2 class="game-title">${item.title}</h2><p class="game-description">${description}</p>`;
+  let inner = `${hasNumberCheat(activeLesson.data.id) ? digitCheatMarkup() : ''}<p class="game-label">Задание ${current + 1}</p><h2 class="game-title">${item.title}</h2><p class="game-description">${description}</p>`;
   if (item.scenario) inner += `<div class="scenario">${item.scenario}</div>`;
   if (item.type === 'emoji') { const stage = item.emojiSeries[emojiStep]; inner += emojiMarkup(item, stage); inner += answersMarkup(stage.choices); }
   if (item.type === 'choice' || item.type === 'opinion') inner += answersMarkup(item.choices, item.type === 'opinion' ? 'opinion' : 'choice-grid');
@@ -1941,6 +2015,20 @@ function scrollChatMessages(animate = true) {
     messages.scrollTo({ top: messages.scrollHeight, behavior: animate && !reduceMotion ? 'smooth' : 'auto' });
   });
 }
+function appendChatMessage(side, text, question = '') {
+  chatMessages.push({ side, text, question });
+  const bubble = document.createElement('div');
+  bubble.className = `message ${side} ${side === 'outgoing' ? 'is-sent' : 'is-received'}`;
+  if (question) {
+    const reaction = document.createElement('span');
+    reaction.textContent = text;
+    const repeatedQuestion = document.createElement('span');
+    repeatedQuestion.textContent = question;
+    bubble.append(reaction, document.createTextNode(' '), repeatedQuestion);
+  } else bubble.textContent = text;
+  card.querySelector('.chat-messages').append(bubble);
+  scrollChatMessages();
+}
 function advanceChat(item) {
   card.querySelector('.feedback')?.remove();
   card.querySelector('.next')?.remove();
@@ -1951,17 +2039,12 @@ function advanceChat(item) {
   window.setTimeout(() => {
     chatStep++;
     const stage = item.dialogue[chatStep];
-    const messages = card.querySelector('.chat-messages');
-    const incoming = document.createElement('div');
-    incoming.className = 'message incoming is-received';
-    incoming.textContent = stage.message;
-    messages.append(incoming);
+    appendChatMessage('incoming', stage.message);
     card.querySelector('.chat-progress').textContent = `${chatStep + 1}/${item.dialogue.length}`;
     hint.textContent = 'Выбери ответ:';
     hint.classList.remove('typing');
     card.querySelector('.chat-choices').outerHTML = answersMarkup(stage.choices, `chat-choices${item.chatTwoColumns ? ' chat-choices--two-column' : ''}`);
     card.querySelectorAll('[data-answer]').forEach(button => button.addEventListener('click', () => answer(Number(button.dataset.answer), button)));
-    scrollChatMessages();
   }, reduceMotion ? 0 : 500);
 }
 function updateScoreText() {
@@ -2254,15 +2337,13 @@ function answer(selected, button) {
   }
   if (!correct) recordPracticeResult(item, false);
   if (correct && chatStep === item.dialogue.length - 1) recordPracticeResult(item, true);
-  if (correct) {
-    chatAnswers[chatStep] = selected;
-    const response = document.createElement('div');
-    response.className = 'message outgoing is-sent';
-    response.textContent = stage.choices[selected];
-    card.querySelector('.chat-messages').append(response);
-    scrollChatMessages();
+  appendChatMessage('outgoing', stage.choices[selected]);
+  if (!correct) {
+    const reaction = typeof stage.wrongReply === 'function' ? stage.wrongReply(selected) : stage.wrongReply || 'Кажется, мы что-то напутали.';
+    appendChatMessage('incoming', reaction, stage.retryQuestion || stage.message);
   }
-  showFeedback(correct, stage.explanation);
+  const chatFeedback = `${pickChatFeedback(correct)} ${stage.explanation}`;
+  showFeedback(correct, chatFeedback, chatFeedback);
   const finalLine = chatStep === item.dialogue.length - 1;
   const chatPageScrollDelay = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 680;
   addNext(correct ? (finalLine ? current === total() - 1 ? 'Посмотреть результат →' : 'Следующее задание →' : 'Продолжить чат →') : 'Попробовать ещё раз →', () => {
@@ -2271,7 +2352,7 @@ function answer(selected, button) {
       completed.add(current);
       document.querySelectorAll('.round')[current].classList.add('done');
       chatStep = 0;
-      chatAnswers = [];
+      chatMessages = [];
       if (completingPending) finish();
       else if (current < total() - 1) { current++; render(); }
       else startReviewOrFinish();
@@ -2587,12 +2668,12 @@ function quickRounds(lessonId) {
 function renderBlitzQuestion() {
   if (!blitz || blitz.seconds <= 0) return finishBlitz();
   const item = blitz.items[blitz.index];
-  const answerClass = item.type === 'fill' ? 'word-options' : item.type === 'opinion' ? 'opinion' : item.wordChoices || item.sequenceWords || (item.compare && activeLesson.data.id === 'numbers') ? 'choice-grid number-word-choices' : 'choice-grid';
+  const answerClass = item.type === 'fill' ? 'word-options' : item.type === 'opinion' ? 'opinion' : item.compare ? `choice-grid comparison-choices${activeLesson.data.id === 'digits' ? ' digit-comparison-choices' : ''}` : item.wordChoices || item.sequenceWords ? 'choice-grid number-word-choices' : 'choice-grid';
   const task = item.type === 'fill' ? `<div class="sentence">${item.sentence}</div>`
     : item.contextScene ? `<p class="digit-prompt">${item.prompt}</p>${digitContextSceneMarkup(item)}`
     : item.digitCountScene ? `<p class="digit-prompt">${item.prompt}</p>${digitCountingSceneMarkup(item)}`
     : item.countScene ? `<p class="digit-prompt">${item.prompt}</p>${countingSceneMarkup(item)}`
-    : item.compare ? `<p class="digit-prompt">${item.prompt}</p><div class="number-compare${activeLesson.data.id === 'digits' ? ' digit-comparison' : ''}" lang="hi">${item.compare.map(value => `<span>${value}</span>`).join('<span class="compare-separator">или</span>')}</div>`
+    : item.compare ? `<p class="digit-prompt">${item.prompt}</p>`
     : item.sequenceWords ? `<p class="digit-prompt">${item.prompt}</p><div class="number-sequence">${item.sequenceWords.map(value => `<span class="number-sequence-token" lang="hi">${value}</span>`).join('')}</div>`
     : item.display ? `<p class="digit-prompt">${item.prompt}</p><div class="digit-display blitz-digit${item.wordDisplay ? ' number-word-display' : ''}${item.largeDisplay ? ' large-number-display' : ''}" lang="hi">${item.display}</div>`
     : item.prompt ? `<div class="scenario">${item.prompt}</div>` : item.scenario ? `<div class="scenario">${item.scenario}</div>` : '';
@@ -3425,6 +3506,7 @@ return { openNumberWordCheat, openNumberWordChoices, startNumberWords };
     'Расставь по порядку': 'Put in order',
     'Расставь названия чисел от меньшего к большему.': 'Arrange the Hindi number names from smallest to largest.',
     'Нажимай на числа от меньшего к большему.': 'Tap the numbers from smallest to largest.',
+    'Перетащи выбранные слова, чтобы поменять их местами.': 'Drag the selected words to change their order.',
     'Соседи': 'Neighbours',
     'Назови число': 'Name the number',
     'Расставь запятые': 'Place the commas',
@@ -3437,6 +3519,7 @@ return { openNumberWordCheat, openNumberWordChoices, startNumberWords };
     'цифры деванагари': 'Devanagari digits',
     'Числовой ряд': 'Number sequence',
     'Какое число больше?': 'Which number is greater?',
+    'Какая цифра больше?': 'Which digit is greater?',
     'Выбери большую из двух цифр.': 'Choose the larger of the two digits.',
     'Выбери большее из двух чисел.': 'Choose the larger of the two numbers.',
     'Найди цифру на единицу больше или меньше.': 'Find the digit one higher or lower.',
@@ -3523,6 +3606,36 @@ return { openNumberWordCheat, openNumberWordChoices, startNumberWords };
     'Деванагари решила схитрить.': 'Devanagari played a trick on you.',
     'Ответ прятался рядом.': 'The answer was right nearby.',
     'Разберём этот фокус.': 'Let us untangle this one.',
+    'Верно!': 'Correct!',
+    'Точно:': 'Exactly:',
+    'Всё сошлось:': 'It all adds up:',
+    'Попали в точку!': 'Spot on!',
+    'Наташа одобряет:': 'Natasha approves:',
+    'Не совсем.': 'Not quite.',
+    'В этот раз мимо:': 'Not this time:',
+    'Давай сверимся:': 'Let us check:',
+    'Если что, шпаргалка — в верхнем углу задания.': 'The reference chart is in the top corner if you need it.',
+    'Кажется, мы что-то напутали.': 'Looks like we got something wrong.',
+    'Тут поезд вообще не туда 😅': 'This train is going the wrong way 😅',
+    'Тут спит какой-то мужик. Кажется, вагон не мой.': 'Some guy is sleeping here. I think this is the wrong carriage.',
+    'Тут спит какой-то мужик. Похоже, место занято.': 'Some guy is sleeping here. Looks like this seat is taken.',
+    'За этой дверью проводники пьют чай. Секция, похоже, не та.': 'The conductors are having tea behind this door. Wrong compartment, I think.',
+    'Я вышла не там и снова вижу тот же киоск 😅': 'I took the wrong exit and found the same kiosk again 😅',
+    'Здесь чужой чемодан. Мой явно в другом шкафчике.': 'This is someone else’s suitcase. Mine is clearly in a different locker.',
+    'Здесь ни одного такси. Похоже, не та стоянка.': 'No taxis here. Looks like the wrong stand.',
+    'Я уехала не в ту сторону 😅': 'I went the wrong way 😅',
+    'Кажется, этого маловато — водитель попросил доплатить.': 'Looks like that is not enough — the driver asked for more.',
+    'Говорит, что нечем разменять. Похоже, с суммой мы напутали.': 'The driver says they cannot make change. Looks like we got the amount wrong.',
+    'Тут спит какой-то мужик.': 'Some guy is sleeping here.',
+    'Дверь не открывается. Номер, кажется, не тот.': 'The door will not open. I think this is the wrong room.',
+    'На табло зовут кого-то другого.': 'They are calling someone else on the display.',
+    'В этом шкафчике чужой чемодан!': 'There is someone else’s suitcase in this locker!',
+    'Бариста протянул чужой чай.': 'The barista handed me someone else’s tea.',
+    'Риелтор посмотрел на меня как-то странно. Давай пересчитаем.': 'The agent gave me a strange look. Let us count again.',
+    'Продавец говорит, что запятые куда-то уехали.': 'The seller says the commas have gone astray.',
+    'В заявке теперь совсем другая сумма.': 'The application now shows a completely different amount.',
+    'Кот явно рассчитывал на другой бюджет.': 'The cat was clearly expecting a different budget.',
+    'Газета пишет другое число. Кажется, мы промахнулись.': 'The newspaper gives a different number. Looks like we missed it.',
     'Почти! Посмотри на выделенный правильный вариант — и запомни его.': 'Almost! Take a look at the highlighted correct answer and remember it.',
     'Следующий вопрос →': 'Next question →',
     'Следующее задание →': 'Next activity →',
@@ -3577,25 +3690,41 @@ return { openNumberWordCheat, openNumberWordChoices, startNumberWords };
     [/^([\d,]+) ₹ = (\d+) (лакх|лакха|лакхов|крор|крора|кроров)\.$/, (_, amount, value, unit) => `₹${amount} = ${largeAmountEnglish(value, unit)}.`],
     [/^([\d,]+) ₹ = (\d+) лакхов = (.+)।$/, (_, amount, value, word) => `₹${amount} = ${value} lakhs = ${word}।`],
     [/^Я на вокзале\. На табло платформа ([०-९])\. К какой идти\?$/, (_, glyph) => `I'm at the station. The board says platform ${glyph}. Which one?`],
+    [/^На табло платформа ([०-९])\. К какой идти\?$/, (_, glyph) => `The board says platform ${glyph}. Which one?`],
     [/^Нашла платформу! На билете вагон ([०-९])\. Какой искать\?$/, (_, glyph) => `Found the platform! My ticket says carriage ${glyph}. Which one?`],
+    [/^На билете вагон ([०-९])\. Какой искать\?$/, (_, glyph) => `My ticket says carriage ${glyph}. Which one?`],
     [/^Я в вагоне\. Моё место ([०-९])\. Куда садиться\?$/, (_, glyph) => `I'm in the carriage. My seat is ${glyph}. Where should I sit?`],
+    [/^Моё место ([०-९])\. Куда садиться\?$/, (_, glyph) => `My seat is ${glyph}. Where should I sit?`],
     [/^На двери секции написано ([०-९])\. Это какой номер\?$/, (_, glyph) => `The compartment door says ${glyph}. What number is that?`],
     [/^Остался выход ([०-९])\. К какому идти\?$/, (_, glyph) => `Now I need exit ${glyph}. Which one?`],
+    [/^На указателе выход ([०-९])\. К какому идти\?$/, (_, glyph) => `The sign says exit ${glyph}. Which one should I take?`],
+    [/^На станции я нашла камеру хранения\. Мой шкафчик ([०-९])\. Какой открыть\?$/, (_, glyph) => `I found the luggage lockers at the station. Mine is ${glyph}. Which one should I open?`],
+    [/^Мой шкафчик ([०-९])\. Какой открыть\?$/, (_, glyph) => `My locker is ${glyph}. Which one should I open?`],
+    [/^Такси ждёт на стоянке ([०-९])\. К какой идти\?$/, (_, glyph) => `The taxi is waiting at stand ${glyph}. Which stand should I go to?`],
     [/^Кондуктор назвал маршрут «([^»]+)»\. Какой автобус мне нужен\?$/, (_, word) => `The conductor said the route is «${word}». Which bus do I need?`],
     [/^Нашла автобус! Водитель сказал, что билет стоит «([^»]+)»\. Сколько рупий приготовить\?$/, (_, word) => `Found the bus! The driver said the ticket costs «${word}». How many rupees?`],
+    [/^Билет стоит «([^»]+)»\. Сколько рупий приготовить\?$/, (_, word) => `The ticket costs «${word}». How many rupees should I get ready?`],
     [/^В билете место «([^»]+)»\. Какое кресло искать\?$/, (_, word) => `My ticket says seat «${word}». Which seat should I find?`],
     [/^Приехала\. Администратор назвал комнату «([^»]+)»\. Какой это номер\?$/, (_, word) => `I've arrived. The receptionist said room «${word}». What number is that?`],
+    [/^Администратор назвал комнату «([^»]+)»\. Какой это номер\?$/, (_, word) => `The receptionist said room «${word}». What number is that?`],
     [/^На стойке мне назвали талон «([^»]+)»\. Какой номер на экране\?$/, (_, word) => `At the desk, they called ticket «${word}». What number is on the screen?`],
+    [/^На бирке от камеры хранения шкафчик «([^»]+)»\. Какой открыть\?$/, (_, word) => `My luggage tag says locker «${word}». Which one should I open?`],
+    [/^На бирке шкафчик «([^»]+)»\. Какой открыть\?$/, (_, word) => `The tag says locker «${word}». Which one should I open?`],
+    [/^В кафе мой заказ «([^»]+)»\. Какой номер ждать\?$/, (_, word) => `My café order is «${word}». Which number should I wait for?`],
+    [/^Мой заказ «([^»]+)»\. Какой номер ждать\?$/, (_, word) => `My order is «${word}». Which number should I wait for?`],
     [/^К платформе (\d+)\.$/, (_, value) => `To platform ${value}.`],
     [/^Вагон (\d+)\.$/, (_, value) => `Carriage ${value}.`],
     [/^На место (\d+)\.$/, (_, value) => `Seat ${value}.`],
     [/^Секция (\d+)\.$/, (_, value) => `Compartment ${value}.`],
     [/^К выходу (\d+)\.$/, (_, value) => `To exit ${value}.`],
+    [/^Шкафчик (\d+)\.$/, (_, value) => `Locker ${value}.`],
+    [/^К стоянке (\d+)\.$/, (_, value) => `To stand ${value}.`],
     [/^Автобус № (\d+)\.$/, (_, value) => `Bus ${value}.`],
     [/^(\d+) рупий\.$/, (_, value) => `${value} rupees.`],
     [/^Место (\d+)\.$/, (_, value) => `Seat ${value}.`],
     [/^Комната (\d+)\.$/, (_, value) => `Room ${value}.`],
     [/^Талон № (\d+)\.$/, (_, value) => `Ticket ${value}.`],
+    [/^Заказ № (\d+)\.$/, (_, value) => `Order ${value}.`],
     [/^Повторить произношение числа (\d+)$/, (_, value) => `Replay the pronunciation of ${value}`],
     [/^(яблоки|шестерёнки|яйца|пришельцы|носки|роботы|пингвины|огурцы|марки): (\d+)$/, (_, kind, count) => `${({ яблоки: 'Apples', шестерёнки: 'Gears', яйца: 'Eggs', пришельцы: 'Aliens', носки: 'Socks', роботы: 'Robots', пингвины: 'Penguins', огурцы: 'Cucumbers', марки: 'Stamps' })[kind]}: ${count}`],
     [/^(\d+) (предмет|предмета|предметов) — ([०-९])\.$/, (_, count, item, glyph) => `${count} objects — ${glyph}.`],
@@ -3618,6 +3747,7 @@ return { openNumberWordCheat, openNumberWordChoices, startNumberWords };
     [/^Холодильник: ([०-९]+) пингвинов$/, (_, value) => `Refrigerator: ${value} penguins`],
     [/^Отдельных пингвинов: (\d+)$/, (_, value) => `Separate penguins: ${value}`],
     [/^(Задание|Вопрос|Число|Карточка) (\d+) из (\d+)$/i, (_, type, current, total) => `${({ Задание: 'Activity', Вопрос: 'Question', Число: 'Number', Карточка: 'Card' })[type] || type} ${current} of ${total}`],
+    [/^Задание (\d+)$/i, (_, index) => `Activity ${index}`],
     [/^Задание (\d+) · (.+)$/i, (_, index, title) => `Activity ${index} · ${translateCore(title)}`],
     [/^ЗАДАНИЕ (\d+) · (.+)$/i, (_, index, title) => `ACTIVITY ${index} · ${translateCore(title.toLowerCase()).toUpperCase()}`],
     [/^Числа (\d+)–(\d+)$/i, (_, first, last) => `Numbers ${first}–${last}`],
@@ -3714,7 +3844,7 @@ return { openNumberWordCheat, openNumberWordChoices, startNumberWords };
     [/^1 (лакх|крор)$/, (_, unit) => `1 ${unit === 'лакх' ? 'lakh' : 'crore'}`],
     [/^(.*) × 1 (лакх|крор)(.*)$/, (_, first, unit, rest) => `${first} × 1 ${unit === 'лакх' ? 'lakh' : 'crore'}${rest}`]
   ];
-  const reactions = ['В яблочко!', 'Есть контакт!', 'Вернее некуда!', 'Точно в цель!', 'Бинго!', 'Разгадано!', 'Небольшая ловушка!', 'Почти поймали!', 'Деванагари решила схитрить.', 'Ответ прятался рядом.', 'Разберём этот фокус.'];
+  const reactions = ['В яблочко!', 'Есть контакт!', 'Вернее некуда!', 'Точно в цель!', 'Бинго!', 'Разгадано!', 'Небольшая ловушка!', 'Почти поймали!', 'Деванагари решила схитрить.', 'Ответ прятался рядом.', 'Разберём этот фокус.', ...chatFeedbackLines.correct, ...chatFeedbackLines.wrong];
 
   function translateCore(value) {
     if (exact.has(value)) return exact.get(value);
